@@ -1,7 +1,7 @@
 {
   "config": {
-    "configFile": "D:\\Nganmai\\PlaywrightDemo\\QA-raksul-work-sample\\playwright.config.ts",
-    "rootDir": "D:/Nganmai/PlaywrightDemo/QA-raksul-work-sample/tests",
+    "configFile": "C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\playwright.config.ts",
+    "rootDir": "C:/Users/Asus/Documents/automation/QA-raksul-work-sample/tests",
     "forbidOnly": false,
     "fullyParallel": true,
     "globalSetup": null,
@@ -40,13 +40,13 @@
     "quiet": false,
     "projects": [
       {
-        "outputDir": "D:/Nganmai/PlaywrightDemo/QA-raksul-work-sample/test-results",
+        "outputDir": "C:/Users/Asus/Documents/automation/QA-raksul-work-sample/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {},
         "id": "chromium",
         "name": "chromium",
-        "testDir": "D:/Nganmai/PlaywrightDemo/QA-raksul-work-sample/tests",
+        "testDir": "C:/Users/Asus/Documents/automation/QA-raksul-work-sample/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -54,13 +54,13 @@
         "timeout": 30000
       },
       {
-        "outputDir": "D:/Nganmai/PlaywrightDemo/QA-raksul-work-sample/test-results",
+        "outputDir": "C:/Users/Asus/Documents/automation/QA-raksul-work-sample/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {},
         "id": "Mobile Safari",
         "name": "Mobile Safari",
-        "testDir": "D:/Nganmai/PlaywrightDemo/QA-raksul-work-sample/tests",
+        "testDir": "C:/Users/Asus/Documents/automation/QA-raksul-work-sample/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -71,7 +71,7 @@
     "shard": null,
     "updateSnapshots": "missing",
     "version": "1.47.2",
-    "workers": 6,
+    "workers": 2,
     "webServer": null
   },
   "suites": [
@@ -82,7 +82,7 @@
       "line": 0,
       "specs": [
         {
-          "title": "TC1: Submit form successfully with all valid information",
+          "title": "TC2: Submit form successfully with all valid information",
           "ok": true,
           "tags": [],
           "tests": [
@@ -94,29 +94,36 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 0,
+                  "workerIndex": 7,
                   "status": "passed",
-                  "duration": 2796,
+                  "duration": 6857,
                   "errors": [],
-                  "stdout": [],
+                  "stdout": [
+                    {
+                      "text": "\n"
+                    },
+                    {
+                      "text": "\n"
+                    }
+                  ],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
                       "title": "Open form then input data",
-                      "duration": 2228
+                      "duration": 3804
                     },
                     {
                       "title": "Click Submit button then verify",
-                      "duration": 139
+                      "duration": 434
                     }
                   ],
-                  "startTime": "2025-09-30T14:54:47.369Z",
+                  "startTime": "2025-11-03T15:25:14.838Z",
                   "attachments": [
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "D:\\Nganmai\\PlaywrightDemo\\QA-raksul-work-sample\\test-results\\module1-example-TC1-Submit-3b5a4--with-all-valid-information-chromium\\trace.zip"
+                      "path": "C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\test-results\\module1-example-TC2-Submit-bdf60--with-all-valid-information-chromium\\trace.zip"
                     }
                   ]
                 }
@@ -124,9 +131,9 @@
               "status": "expected"
             }
           ],
-          "id": "118ca4601c42875dc528-c9a0791c08884b41e9fc",
+          "id": "118ca4601c42875dc528-eeb0753ef99229725f87",
           "file": "module1/example.spec.ts",
-          "line": 11,
+          "line": 28,
           "column": 5
         }
       ]
@@ -134,8 +141,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2025-09-30T14:54:46.108Z",
-    "duration": 5692.495000000112,
+    "startTime": "2025-11-03T15:25:12.405Z",
+    "duration": 15310.625999999698,
     "expected": 1,
     "skipped": 0,
     "unexpected": 0,

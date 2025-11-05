@@ -12,7 +12,7 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
-  fullyParallel: true,
+  fullyParallel: true, // nếu là true thì nó chạy tất cả TC cùng 1 lúc, false thì chạy tuần tự
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
@@ -22,9 +22,9 @@ export default defineConfig({
 
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
-    ['list'],
-    ['json', {  outputFile: 'test-results.json' }],
-    ['html', { outputFolder: 'playwright-report', open: 'never' }]
+    ['list'], // list runner TC on Test Result
+    ['json', {  outputFile: 'test-results.json' }], 
+    ['html', { outputFolder: 'playwright-report', open: 'never' }] 
   ],
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -33,16 +33,16 @@ export default defineConfig({
     // baseURL: 'http://127.0.0.1:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on',
+    trace: 'on', 
 
-    headless: false,
+    headless: false, // Not open brower
   },
 
   /* Configure projects for major browsers */
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'], },
+      use: { ...devices['Desktop Chrome'], },//Select brower
     },
 
     // {
