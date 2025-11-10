@@ -26,27 +26,21 @@ test('TC1: Submit form successfully with all valid information', async ({ page }
 });
 
 test('TC2: Submit form successfully with all valid information', async ({ page }) => {
-  const caseConf = suiteConf.case.TC1;
-  const form = new Form(page);
-  
-  await test.step("Open form then input data",  async () => {
-    await page.goto(suiteConf.base_url)
-    //await form.inputData(caseConf.input_data)
-    const data = caseConf.input_data;
+  await test.step("Open form then input data", async () => {
+    await page.goto('https://raksul.github.io/recruit-qa-engineer-work-sample/');
 
-    await form.inputTextField("email", data.email);
-    await form.inputTextField("lastName", data.lastName);
-    await form.inputTextField("firstName", data.firstName);
-    await form.selectInfoSource(data.infoSource);
-    await form.selectServicesOfInterest(data.servicesOfInterest);
-    await form.selectTypeOfAssociation(data.typeOfAssociation);
-    await form.inputTextField("explanation", data.explanation);
+    await page.fill('//input[@id="form_item_email"]', 'nganmai@mailsac.com');
+    await page.fill('//input[@id="form_item_lastName"]', 'Mai');
+    await page.fill('//input[@id="form_item_firstName"]', 'Ngan');
+    await page.selectOption('//span[@class="ant-select-selection-item"]', { label: 'Other' });
+    await page.check('//input[@type="checkbox" and @value="Printing"]');
+    await page.check('//input[@type="radio" and @value="Reseller"]');
+    await page.fill('//textarea[@id="form_item_explanation"]', 'NaN');
   });
 
-  await test.step("Click Submit button then verify",  async () => {
-    await page.locator(`//button[@type="submit"]`).click();
-    expect(await form.isMessageVisible(MessageContent.SUBMIT_SUCCESS)).toBeTruthy();
+  await test.step("Click Submit button then verify", async () => {
+    await page.click('//button[@type="submit"]');
+    const successMessage = page.locator(`text=${MessageContent.SUBMIT_SUCCESS}`);
+    await expect(successMessage).toBeVisible();
   });
-  console.log();
-  console.log();
 });

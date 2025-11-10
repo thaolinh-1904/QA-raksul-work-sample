@@ -83,7 +83,7 @@
       "specs": [
         {
           "title": "TC2: Submit form successfully with all valid information",
-          "ok": true,
+          "ok": false,
           "tags": [],
           "tests": [
             {
@@ -94,31 +94,46 @@
               "projectName": "chromium",
               "results": [
                 {
-                  "workerIndex": 7,
-                  "status": "passed",
-                  "duration": 6857,
-                  "errors": [],
-                  "stdout": [
+                  "workerIndex": 15,
+                  "status": "timedOut",
+                  "duration": 30383,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
                     {
-                      "text": "\n"
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
                     },
                     {
-                      "text": "\n"
+                      "location": {
+                        "file": "C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts",
+                        "column": 16,
+                        "line": 32
+                      },
+                      "message": "Error: page.fill: Test timeout of 30000ms exceeded.\nCall log:\n  \u001b[2m- waiting for locator('#email')\u001b[22m\n\n\n\u001b[0m \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://raksul.github.io/recruit-qa-engineer-work-sample/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#email'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'nganmai@mailsac.com'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#lastName'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Mai'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#firstName'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Ngan'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mselectOption(\u001b[32m'#infoSource'\u001b[39m\u001b[33m,\u001b[39m { label\u001b[33m:\u001b[39m \u001b[32m'Other'\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\n\u001b[2m    at C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts:32:16\u001b[22m\n\u001b[2m    at C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts:29:3\u001b[22m"
                     }
                   ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
                   "steps": [
                     {
                       "title": "Open form then input data",
-                      "duration": 3804
-                    },
-                    {
-                      "title": "Click Submit button then verify",
-                      "duration": 434
+                      "duration": 29279,
+                      "error": {
+                        "message": "Error: page.fill: Test timeout of 30000ms exceeded.\nCall log:\n  \u001b[2m- waiting for locator('#email')\u001b[22m\n",
+                        "stack": "Error: page.fill: Test timeout of 30000ms exceeded.\nCall log:\n  \u001b[2m- waiting for locator('#email')\u001b[22m\n\n    at C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts:32:16\n    at C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts:29:3",
+                        "location": {
+                          "file": "C:\\Users\\Asus\\Documents\\automation\\QA-raksul-work-sample\\tests\\module1\\example.spec.ts",
+                          "column": 16,
+                          "line": 32
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://raksul.github.io/recruit-qa-engineer-work-sample/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#email'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'nganmai@mailsac.com'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#lastName'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Mai'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mfill(\u001b[32m'#firstName'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Ngan'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mselectOption(\u001b[32m'#infoSource'\u001b[39m\u001b[33m,\u001b[39m { label\u001b[33m:\u001b[39m \u001b[32m'Other'\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                      }
                     }
                   ],
-                  "startTime": "2025-11-03T15:25:14.838Z",
+                  "startTime": "2025-11-10T16:48:18.962Z",
                   "attachments": [
                     {
                       "name": "trace",
@@ -128,7 +143,7 @@
                   ]
                 }
               ],
-              "status": "expected"
+              "status": "unexpected"
             }
           ],
           "id": "118ca4601c42875dc528-eeb0753ef99229725f87",
@@ -141,11 +156,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2025-11-03T15:25:12.405Z",
-    "duration": 15310.625999999698,
-    "expected": 1,
+    "startTime": "2025-11-10T16:48:16.173Z",
+    "duration": 34684.46700000763,
+    "expected": 0,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }
